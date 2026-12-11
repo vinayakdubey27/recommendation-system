@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# PyCharm settings (must never be uploaded)
+.idea/
+
+# Dataset (MovieLens has its own licence, so it is not uploaded; the README says how to get it)
+data/
